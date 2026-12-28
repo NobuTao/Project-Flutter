@@ -1,3 +1,4 @@
+
 # Project Pertama - Profil Mahasiswa
 
 Aplikasi Flutter sederhana yang menampilkan profil mahasiswa dengan fitur apresiasi (like) menggunakan `StatefulWidget`, serta latihan dasar Dart null safety pada `latihan_dart.dart`.
@@ -8,7 +9,17 @@ Aplikasi Flutter sederhana yang menampilkan profil mahasiswa dengan fitur apresi
 | :--- | :--- |
 | **Nama** | Fajar Cahya Saputra |
 | **NIM** | 241080200125 |
-| **Program Studi** | Informatika |
+| **Program Studi** | Informatika |# Project Pertama - Profil Mahasiswa
+
+Aplikasi Flutter sederhana yang menampilkan profil mahasiswa dengan fitur apresiasi (like) menggunakan `StatefulWidget`, serta latihan dasar Dart null safety pada `latihan_dart.dart`.
+
+## Identitas
+
+| Keterangan        | Data                |
+| :---------------- | :------------------ |
+| **Nama**          | Fajar Cahya Saputra |
+| **NIM**           | 241080200125        |
+| **Program Studi** | Informatika         |
 
 ## Output `dart run latihan_dart.dart`
 
@@ -73,12 +84,3 @@ flowchart TD
     B --> F["floatingActionButton: FloatingActionButton"]
     F --> F1["Icon (Icons.thumb_up)"]
 ```
-
-## Catatan Uji Interaksi
-
-Berikut adalah bagian untuk mencatat hasil pengujian interaksi tombol pada aplikasi `HalamanProfil`:
-
-| Aksi / Komponen | Perilaku yang Diharapkan | Status Uji | Catatan |
-| :--- | :--- | :--- | :--- |
-| **Tombol Jempol (`FloatingActionButton`)** | Memanggil `_tambahApresiasi()` dengan `setState()`, sehingga nilai `Jumlah Apresiasi: $_jumlahLike` bertambah `1` setiap kali ditekan. | [ ] Belum diuji / [ ] Sesuai | _Isi catatan hasil uji pada emulator/perangkat._ |
-| **Tombol Reset di `AppBar` (`Icons.refresh`)** | Memanggil `_resetApresiasi()` dengan `setState()`, sehingga nilai `Jumlah Apresiasi` kembali ke `0`. | [ ] Belum diuji / [ ] Sesuai | _Isi catatan hasil uji pada emulator/perangkat._ |
