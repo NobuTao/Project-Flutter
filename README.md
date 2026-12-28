@@ -84,3 +84,12 @@ flowchart TD
     B --> F["floatingActionButton: FloatingActionButton"]
     F --> F1["Icon (Icons.thumb_up)"]
 ```
+
+<img width="811" height="761" alt="gambar" src="https://github.com/user-attachments/assets/a69b9e0b-4dfb-4d29-a093-1585acb2c141" />
+<img width="811" height="761" alt="gambar" src="https://github.com/user-attachments/assets/896a05c4-fd4c-45a7-8fb2-c6faa7a2f91f" />
+<img width="811" height="761" alt="gambar" src="https://github.com/user-attachments/assets/d2437948-5224-4349-989a-17dec228420c" />
+
+
+
+
+
